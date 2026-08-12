@@ -1,19 +1,63 @@
-<section class="container-projetos">
-  <article class="card">
-    <h3>Projeto 1</h3>
-    <p>Descrição rápida do projeto 1.</p>
-    <a href="#" class="btn">Ver Mais</a>
-  </article>
+/* Container pai: controla o alinhamento lado a lado */
+.container-projetos {
+  background-color: #f4f4f4;
+  display: flex;
+  flex-direction: row;      /* Organiza os cards em linha */
+  flex-wrap: wrap;          /* Quebra para a linha de baixo em telas menores (Mobile) */
+  justify-content: center;  /* Centraliza os cards no container */
+  align-items: stretch;     /* Faz todos os cards ficarem com a mesma altura */
+  gap: 24px;                /* Espaçamento uniforme entre os cards */
+  padding: 40px 20px;       /* Espaçamento interno em volta da seção */
+}
 
-  <article class="card">
-    <h3>Projeto 2</h3>
-    <p>Descrição rápida do projeto 2.</p>
-    <a href="#" class="btn">Ver Mais</a>
-  </article>
+/* Card individual: visual moderno e estrutura interna */
+.card {
+  display: flex;
+  flex-direction: column;    /* Conteúdo interno empilhado na vertical */
+  justify-content: space-between; /* Empurra o botão para o rodapé do card */
+  flex: 1 1 300px;           /* Cresce se houver espaço, encolhe se preciso, base de 300px */
+  max-width: 350px;          /* Evita que um card sozinho fique gigante em telas grandes */
+  background-color: #ffffff;
+  border-radius: 12px;       /* Bordas arredondadas modernas */
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Sombra leve e suave */
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* Transição para o hover */
+}
 
-  <article class="card">
-    <h3>Projeto 3</h3>
-    <p>Descrição rápida do projeto 3.</p>
-    <a href="#" class="btn">Ver Mais</a>
-  </article>
-</section>
+/* Efeito ao passar o mouse */
+.card:hover {
+  transform: translateY(-4px); /* Eleva o card levemente */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); /* Intensifica a sombra */
+}
+
+/* Estilização interna dos elementos do card */
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #2c3e50;
+  font-size: 1.25rem;
+}
+
+.card p {
+  color: #666666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  text-align: center;
+  background-color: #0066cc;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #0052a3;
+}
