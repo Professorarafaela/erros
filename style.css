@@ -1,45 +1,42 @@
-/* Container pai: controla o alinhamento lado a lado */
 .container-projetos {
-  background-color: #f4f4f4;
+  background-color: #f0f4f8; /* Fundo suave levemente azulado */
   display: flex;
-  flex-direction: row;      /* Organiza os cards em linha */
-  flex-wrap: wrap;          /* Quebra para a linha de baixo em telas menores (Mobile) */
-  justify-content: center;  /* Centraliza os cards no container */
-  align-items: stretch;     /* Faz todos os cards ficarem com a mesma altura */
-  gap: 24px;                /* Espaçamento uniforme entre os cards */
-  padding: 40px 20px;       /* Espaçamento interno em volta da seção */
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+  padding: 40px 20px;
 }
 
-/* Card individual: visual moderno e estrutura interna */
 .card {
   display: flex;
-  flex-direction: column;    /* Conteúdo interno empilhado na vertical */
-  justify-content: space-between; /* Empurra o botão para o rodapé do card */
-  flex: 1 1 300px;           /* Cresce se houver espaço, encolhe se preciso, base de 300px */
-  max-width: 350px;          /* Evita que um card sozinho fique gigante em telas grandes */
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1 1 300px;
+  max-width: 350px;
   background-color: #ffffff;
-  border-radius: 12px;       /* Bordas arredondadas modernas */
+  border-radius: 12px;
   padding: 24px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Sombra leve e suave */
-  transition: transform 0.2s ease, box-shadow 0.2s ease; /* Transição para o hover */
+  border-top: 4px solid #2563eb; /* Detalhe azul no topo */
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* Efeito ao passar o mouse */
 .card:hover {
-  transform: translateY(-4px); /* Eleva o card levemente */
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); /* Intensifica a sombra */
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.16);
 }
 
-/* Estilização interna dos elementos do card */
 .card h3 {
   margin-top: 0;
   margin-bottom: 12px;
-  color: #2c3e50;
+  color: #1e293b; /* Texto escuro e elegante */
   font-size: 1.25rem;
 }
 
 .card p {
-  color: #666666;
+  color: #64748b;
   font-size: 0.95rem;
   line-height: 1.5;
   margin-bottom: 20px;
@@ -48,7 +45,7 @@
 .btn {
   display: inline-block;
   text-align: center;
-  background-color: #0066cc;
+  background-color: #2563eb; /* Azul vibrante */
   color: #ffffff;
   padding: 10px 16px;
   border-radius: 6px;
@@ -59,5 +56,5 @@
 }
 
 .btn:hover {
-  background-color: #0052a3;
+  background-color: #1d4ed8;
 }
